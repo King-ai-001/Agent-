@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+chromadb
+sentence-transformers
+openai
+pypdf2
+python-docx
+python-multipart
